@@ -1,0 +1,10 @@
+{
+  "name": "screenshot-sorter",
+  "title": "Screenshot Sorter",
+  "description": "Auto-detects screenshots and moves them into organized dated folders. Supports dry-run, watch mode, and report generation.",
+  "author": "Ritik Mandal",
+  "version": "1.0.0",
+  "language": "python",
+  "entrypoint": "src/main.py"
+}
+
